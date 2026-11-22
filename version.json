@@ -1,7 +1,7 @@
 {
-  "version": 20261108,
-  "lastUpdated": "2026-11-08",
-  "dataHash": "9866d211975a3b87c63f3fe102f23123868770da04e7c49c75b1d86b59eddc5a",
+  "version": 20261122,
+  "lastUpdated": "2026-11-22",
+  "dataHash": "b7784d74192d1b92c60d8ecbe5e4a46209e769187a22b91cd829c6289383d0d6",
   "busStopsUrl": "https://cdn.jsdelivr.net/gh/josimcodes/wmb-assets@main/bus_stops.min.json",
   "busRoutesUrl": "https://cdn.jsdelivr.net/gh/josimcodes/wmb-assets@main/bus_routes.min.json"
 }
